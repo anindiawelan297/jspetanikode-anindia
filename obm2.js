@@ -1,0 +1,1 @@
+Math.pow(n, 1/root);

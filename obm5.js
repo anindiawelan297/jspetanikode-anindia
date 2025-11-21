@@ -1,0 +1,1 @@
+var x = Math.abs(-2)

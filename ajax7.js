@@ -1,0 +1,1 @@
+xhr.open("GET", url, true);

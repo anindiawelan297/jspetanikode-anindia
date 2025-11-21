@@ -1,0 +1,1 @@
+var n = Math.sin(10);
